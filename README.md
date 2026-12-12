@@ -4,6 +4,8 @@ Demo pelaporan masalah kos berbahasa Indonesia untuk DevFest 2026. Penghuni meng
 
 Repository: [Pixelneery/devfest2026](https://github.com/Pixelneery/devfest2026).
 
+Aplikasi: [Sekos di Google Cloud Run](https://sekos-816667783039.asia-southeast2.run.app).
+
 ## Alur demo
 
 Pilihan profil adalah identitas demo, bukan autentikasi produksi. Gunakan data fiktif saja; jangan masukkan data pribadi atau foto penghuni nyata.
@@ -17,7 +19,9 @@ Pilihan profil adalah identitas demo, bukan autentikasi produksi. Gunakan data f
 1. Pilih `resident-a` dan buat laporan fiktif, misalnya keran bocor di A-01.
 2. Beralih ke `owner` untuk melihat laporan dan memperbarui status tindak lanjut.
 3. Kembali ke `resident-a` untuk memeriksa perkembangan laporan.
-4. Gunakan `resident-b` untuk mencoba alur penghuni kamar B-02.
+4. Gunakan `resident-b` untuk mencoba alur penghuni kamar B-02 atau memilih “Saya juga terdampak” pada laporan fasilitas bersama.
+
+Pada layar kecil, pilih laporan untuk membuka detail dalam sheet yang dapat ditutup dengan tombol kembali atau Escape. Pada desktop, detail tampil di samping daftar. Indikator Dilaporkan, Diproses, dan Selesai menunjukkan status perbaikan saat ini.
 
 ## Menjalankan lokal
 
@@ -82,3 +86,5 @@ Cloud Build menggunakan Dockerfile dalam repository. Tambahkan `--service-accoun
 - Node.js 24 LTS, Docker standalone, Google Cloud Build, dan Cloud Run.
 
 Konfigurasi mempertahankan Cache Components dan Partial Prefetching. Jalankan `npm run lint` dan `npm run build` untuk pemeriksaan sebelum deploy; setelah deploy, ulangi alur demo di atas dengan penyimpanan Firestore.
+
+Smoke test API dapat dijalankan dengan `node scripts/verify-api.mjs http://localhost:3000`. Pengujian ini membuat laporan fiktif, memeriksa pemisahan tampilan kamar, pembaruan pemilik, serta tombol terdampak, lalu menandai laporan uji sebagai selesai.

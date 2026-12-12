@@ -10,7 +10,9 @@ Teknologi: Next.js, React, TypeScript, Tailwind CSS, Google Cloud Firestore, Goo
 
 Repository public: https://github.com/Pixelneery/devfest2026
 
-Link aplikasi dan screenshot: lihat README setelah deployment selesai.
+Link aplikasi: https://sekos-816667783039.asia-southeast2.run.app
+
+Screenshot dashboard tersimpan di folder Pictures sebagai `Sekos-Dashboard.png`.
 
 ## Alur presentasi
 
