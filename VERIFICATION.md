@@ -14,6 +14,12 @@ Checked on 12 December 2026 using the production standalone build and Playwright
 
 Local evidence is saved under `/tmp/opencode/sekos-polish-final-regression`, `/tmp/opencode/sekos-polish-craft`, `/tmp/opencode/sekos-polish-verified`, and `/tmp/opencode/sekos-states-check.json` on the verification machine.
 
+## Live deployment
+
+Cloud Run revision `sekos-00003-8p6` is Ready and serves 100% of traffic at https://sekos-816667783039.asia-southeast2.run.app. Post-deployment checks passed desktop/mobile rendering without console errors or horizontal overflow, Firestore reads and private filtering for all three profiles, the mobile detail sheet and repair stages, Escape focus return, report form, and owner draft retention after resizing. These live checks did not change reports.
+
+Fresh desktop, mobile, and detail screenshots are saved in `Pictures/Sekos-Polished` on the verification machine. Live check results are in `/tmp/opencode/sekos-polish-live-api.json`, `/tmp/opencode/sekos-polish-live-ui.json`, and the screenshot directory's `sekos-browser-report.json`.
+
 ## Recorded interactions
 
 - Profile selector: loads A, B, and owner queues. Late owner responses do not replace resident B's reports or notices.
